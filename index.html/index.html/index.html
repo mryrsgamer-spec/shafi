@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b14">
+  <meta name="description" content="The official SHAFI app download page. Simple by design, made with care.">
+  <title>SHAFI — Official App</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tus-js-client@4/dist/tus.min.js"></script>
+  <script src="config.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <header class="site-header wrap">
+    <a class="brand" href="#top" aria-label="SHAFI home">
+      <span class="brand-mark">S</span>
+      <span>SHAFI<span class="brand-dot">.</span></span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#download">Download</a>
+      <a class="nav-admin" href="#admin">Admin <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> THE OFFICIAL SHAFI APP PAGE</div>
+        <h1>Simple by design.<br><span>SHAFI</span> by name.</h1>
+        <p class="hero-lead">A clean, thoughtful calculator experience. Made to keep everyday calculations clear and simple.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#download">Explore the app <span aria-hidden="true">↓</span></a>
+          <a class="button button-quiet" href="#about">Discover SHAFI</a>
+        </div>
+        <div class="hero-note"><span class="tiny-check">✓</span> Official release · Direct APK download</div>
+      </div>
+      <div class="hero-art" aria-label="SHAFI app brand artwork">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="art-glow"></div>
+        <div class="app-tile">
+          <div class="tile-top"><span class="tile-dot"></span><span class="tile-dot"></span><span class="tile-dot"></span></div>
+          <div class="tile-symbol">S<span>.</span></div>
+          <div class="tile-name">SHAFI</div>
+          <div class="tile-sub">CALCULATOR</div>
+          <div class="tile-lines"><i></i><i></i><i></i></div>
+        </div>
+        <div class="floating-chip chip-top">DESIGNED WITH CARE</div>
+        <div class="floating-chip chip-bottom"><span class="chip-star">✦</span> Made for everyday use</div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="SHAFI brand values">
+      <div class="ticker-track"><span>SHAFI</span><b>✦</b><span>SIMPLICITY FIRST</span><b>✦</b><span>MADE WITH CARE</span><b>✦</b><span>SHAFI</span><b>✦</b><span>SIMPLICITY FIRST</span><b>✦</b><span>MADE WITH CARE</span><b>✦</b></div>
+    </section>
+
+    <section class="section wrap" id="about">
+      <div class="section-heading">
+        <div class="eyebrow">A LITTLE ABOUT SHAFI</div>
+        <h2>Less clutter.<br><span>More clarity.</span></h2>
+        <p>SHAFI is built around one simple idea: useful things should feel easy to use. A clear experience, a focused purpose, and care in the details.</p>
+      </div>
+      <div class="value-grid">
+        <article class="value-card"><div class="value-icon">✳</div><h3>Simple at heart</h3><p>A straightforward experience that keeps the focus on what matters.</p></article>
+        <article class="value-card"><div class="value-icon">⌁</div><h3>Clean by nature</h3><p>A calm, uncluttered presentation with clarity in every detail.</p></article>
+        <article class="value-card"><div class="value-icon">✦</div><h3>SHAFI standard</h3><p>Thoughtful design, a clear identity, and a little personality.</p></article>
+      </div>
+    </section>
+
+    <section class="download-section" id="download">
+      <div class="wrap download-wrap">
+        <div class="download-copy">
+          <div class="eyebrow"><span class="pulse"></span> OFFICIAL ANDROID RELEASE</div>
+          <h2>Your next<br><span>SHAFI</span> download.</h2>
+          <p>Get the latest official SHAFI Calculator APK right here. When a new release is published, this page updates automatically.</p>
+          <div class="release-meta" id="release-meta" aria-live="polite">
+            <span class="meta-dot"></span><span id="release-status">Checking for the latest release…</span>
+          </div>
+          <a class="button button-primary download-button is-disabled" id="download-button" href="#download" aria-disabled="true">No release yet <span aria-hidden="true">↓</span></a>
+          <p class="download-hint" id="download-hint">The download button will appear when SHAFI publishes an APK.</p>
+        </div>
+        <div class="release-card">
+          <div class="release-card-header"><span class="release-icon">S<span>.</span></span><span class="official-tag">OFFICIAL RELEASE</span></div>
+          <div class="release-card-title">SHAFI Calculator</div>
+          <div class="release-card-sub">Android application</div>
+          <div class="release-divider"></div>
+          <div class="release-row"><span>Version</span><strong id="release-version">Waiting for release</strong></div>
+          <div class="release-row"><span>File size</span><strong id="release-size">—</strong></div>
+          <div class="release-row"><span>Published</span><strong id="release-date">—</strong></div>
+          <div class="release-notes" id="release-notes">The latest SHAFI release will be listed here.</div>
+          <div class="card-foot"><span class="secure-symbol">◇</span> Official SHAFI download page</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing wrap">
+      <div class="closing-mark">S<span>.</span></div>
+      <div><div class="eyebrow">THE SHAFI PROMISE</div><h2>Thoughtful in every detail.<br><span>SHAFI in every way.</span></h2></div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <a class="brand footer-brand" href="#top"><span class="brand-mark">S</span><span>SHAFI<span class="brand-dot">.</span></span></a>
+    <p>© <span id="year"></span> SHAFI. Made with care.</p>
+    <a href="#admin" class="footer-admin">Admin access ↗</a>
+  </footer>
+
+  <section class="admin-overlay" id="admin" aria-labelledby="admin-title">
+    <div class="admin-panel">
+      <a href="#top" class="close-admin" aria-label="Close admin panel">✕</a>
+      <div class="eyebrow">PRIVATE AREA</div>
+      <h2 id="admin-title">SHAFI <span>Release Desk.</span></h2>
+      <p class="admin-intro">Sign in to publish a new APK. Once upload completes, the public download page updates automatically.</p>
+      <div class="config-warning" id="config-warning" hidden>Connect this site to your Supabase project first. Add your Project URL and Publishable key in <b>config.js</b>.</div>
+      <form id="login-form" class="admin-form">
+        <label for="admin-email">Admin email</label>
+        <input id="admin-email" type="email" autocomplete="username" placeholder="you@example.com" required>
+        <label for="admin-password">Password</label>
+        <input id="admin-password" type="password" autocomplete="current-password" placeholder="Your admin password" required>
+        <button class="button button-primary full-button" type="submit" id="login-button">Sign in <span>→</span></button>
+      </form>
+      <div id="upload-area" hidden>
+        <div class="signed-in-row"><span class="signed-in-dot"></span><span id="signed-in-email">Signed in</span><button id="logout-button" class="text-button" type="button">Sign out</button></div>
+        <form id="upload-form" class="admin-form">
+          <label for="apk-file">Choose APK file</label>
+          <label class="file-drop" for="apk-file"><span class="file-icon">↑</span><strong id="file-label">Choose your .apk file</strong><small>APK only · Maximum 50 MB on Supabase Free</small><input id="apk-file" type="file" accept=".apk,application/vnd.android.package-archive" required></label>
+          <label for="version-input">Version name</label>
+          <input id="version-input" type="text" maxlength="30" placeholder="e.g. 1.0.0" required>
+          <label for="notes-input">Release notes <span class="optional">(optional)</span></label>
+          <textarea id="notes-input" rows="3" maxlength="300" placeholder="What's new in this release?"></textarea>
+          <button class="button button-primary full-button" type="submit" id="publish-button">Publish release <span>↑</span></button>
+        </form>
+        <div class="admin-message" id="admin-message" role="status" aria-live="polite"></div>
+      </div>
+      <p class="admin-footnote">Uploads are restricted by your Supabase security policies. Never put a Supabase secret/service-role key in this website.</p>
+    </div>
+  </section>
+</body>
+</html>
